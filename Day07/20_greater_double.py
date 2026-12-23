@@ -1,0 +1,12 @@
+#Given a list of numbers, use filter() to select numbers greater than 10, then use 
+#map() to double them
+def double():
+    list1=[11,2,32,4,21,54,6,2,43,2,67]
+    list1_a=lambda n:n>10
+    greater_10=list(filter(list1_a,list1))
+    list1_b=lambda n:n*2
+    double1=list(map(list1_b,greater_10))
+    print(f"original list : {list1}")
+    print(f"elements greater than 10 : {greater_10}")
+    print(f"double the greater no. = {double1}")
+double()
