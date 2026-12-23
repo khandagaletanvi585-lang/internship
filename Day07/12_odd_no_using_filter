@@ -4,5 +4,5 @@ def odd():
     odd_a=lambda n: n%2==1
     odd_list=list(filter(odd_a,list1))
     print(f"list1 = {list1}")
-    print(f"even list = {odd_list}")
+    print(f"odd list = {odd_list}")
 odd()
